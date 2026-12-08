@@ -58,7 +58,7 @@ _Galore_ by Kirsty MacColl - Only purchased for _There's a Guy Works Down the Ch
 
 _Showbiz_ by Muse - Alt rock/hard rock - I don't even like this one but my parents have all the Muse albums except _The 2nd Law_ for some reason so I've inherited them.
 
-_Origin of Symmetry_ by Muse - Alt rock/prog rock - Quite a few standout singles here like _Plug In Baby_ and _New Born_/
+_Origin of Symmetry_ by Muse - Alt rock/prog rock - Quite a few standout singles here like _Plug In Baby_ and _New Born_.
 
 _Absolution_ by Muse - Alt rock/prog rock - Don't like this one as much.
 
@@ -80,6 +80,8 @@ _The Black Parade_ by My Chemical Romance - Emo/alt rock/pop-punk - Really solid
 
 _Danger Days: The True Lives of the Fabulous Killjoys_ by My Chemical Romance - Alt rock/pop-punk/glam rock - I don't care what anyone says, this is the best MCR album ever and every single song on it makes me want to drive a car off a cliff. I also have the deluxe edition but I won't list it twice. Plus it's not actually on my CD shelf since it doesn't fit. ![The Fat of the Land](/assets/images/blog-pics/fat-of-land.jpg)
 
+_I Love My Computer_ by Ninajarichi - EDM/dance - I don't normally listen to EDM but god damn it this is an amazing album and a love letter to my generation.
+
 _The Downward Spiral_ by Nine Inch Nails - Industrial - There's a post somewhere about someone listening to this album and thinking the bin lorry outside was part of the music. I can see that. It's dope.
 
 _Supernova_ by Nova Twins - Alt rock/punk rock - This album is good but I'm still on the hunt for _We Are The Girls_, which was better. Their new stuff is rubbish.
@@ -87,6 +89,8 @@ _Supernova_ by Nova Twins - Alt rock/punk rock - This album is good but I'm stil
 _The Fat of the Land_ by The Prodigy - Big beat/electropunk/techno - Another incredible album inherited from my mum. I adore it, it's great for workouts.
 
 _Invaders Must Die_ by The Prodigy - Big beat/new rave - This is a bit more mainstream but goddamnit I still love it. _Omen_ is an all-timer.
+
+_Rage Against The Machine_ by Rage Against The Machine - Rap metal/alt metal - I'm completely obsessed with Tom Morello.
 
 _The Rise and Fall of a Midwest Princess_ by Chappell Roan - Synth-pop/alt-pop - I liked this before it was cool, OK? I've been obsessing over Chappell since the _Casual_ music video. I broke out of hospital to see Chappell at Reading. It was worth it.
 
